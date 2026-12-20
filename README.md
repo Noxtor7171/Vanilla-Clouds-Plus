@@ -2,10 +2,7 @@
 <img align="right" src="icon.png" alt="Vanilla Clouds+" title="Vanilla Clouds+" height="72" />
 
 ## 📻 Notice board ##
-Support for 1.6.1-1.21.8 and 1.21.9-26.3. Horizon support is available! Have fun!
-#
-### A subtle visual enhancement for Minecraft's rain.
-This resource pack redesigns Minecraft's vanilla clouds with a softer, more natural appearance while preserving their iconic blocky style. The result is a sky that feels calmer and more atmospheric without drifting away from the vanilla experience.
+Support for 1.6.1-1.21.8 and 1.21.9-26.4. Have fun!
 
 ### Features:
 
